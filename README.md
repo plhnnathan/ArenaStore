@@ -34,4 +34,4 @@ ArenaStore is a full-stack e-commerce application developed as a practical proje
 4. Run the project on a local server like XAMPP or WAMP.
 
 ## 📧 Contact
-Nathan Chaia | [LinkedIn](https://www.linkedin.com/in/nathan-chaia-ba57773a2)
+Nathan Chaia | [LinkedIn](www.linkedin.com/in/plhnathan)
